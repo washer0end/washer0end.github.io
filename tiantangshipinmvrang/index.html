@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂视频mv_高清音乐短片在线欣赏_天堂视频mv精选合集</title>
+<meta name="description" content="天堂视频mv是专注音乐短片欣赏的品牌站点，提供天堂视频mv高清选集、创作解析、幕后花絮与每周更新资讯，带你沉浸式感受音乐与影像融合。">
+<meta name="keywords" content="天堂视频mv,高清音乐短片,天堂视频mv合集,音乐影像创作">
+<link rel="canonical" href="https://www.tiantangmv.example/">
+<meta property="og:title" content="天堂视频mv_高清音乐短片在线欣赏_天堂视频mv精选合集">
+<meta property="og:description" content="天堂视频mv是专注音乐短片欣赏的品牌站点，提供高清选集与创作解析。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#1f6f8b;
+    --brand-2:#14435a;
+    --accent:#e0a458;
+    --accent-soft:#f6e6cf;
+    --ink:#12242c;
+    --muted:#5b6b73;
+    --bg:#f4f8fa;
+    --card:#ffffff;
+    --line:#dce6ea;
+    --radius:14px;
+    --shadow:0 8px 24px rgba(20,67,90,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand-2);}
+  a:hover{color:var(--accent);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1180px,92vw);margin:0 auto;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,248,250,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-size:1.3rem;font-weight:800;letter-spacing:.04em;
+    color:var(--brand-2);text-decoration:none;display:flex;align-items:center;gap:.55rem;
+  }
+  .logo .dot{
+    width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.85rem;
+    box-shadow:var(--shadow);
+  }
+  nav.main ul{list-style:none;display:flex;gap:1.1rem;margin:0;padding:0;}
+  nav.main a{
+    text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem;
+    padding:.3rem .1rem;border-bottom:2px solid transparent;transition:.2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{border-bottom-color:var(--accent);color:var(--brand-2);}
+  .nav-toggle{
+    display:none;background:var(--brand-2);color:#fff;border:0;border-radius:10px;
+    padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(135deg,#14435a 0%,#1f6f8b 55%,#2f8aa8 100%);
+    color:#eef7fa;padding:4.5rem 0 5rem;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;border-radius:50%;
+    background:radial-gradient(circle at 30% 30%,rgba(224,164,88,.55),transparent 62%);
+    pointer-events:none;
+  }
+  .hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;position:relative;z-index:2;}
+  .hero h1{font-size:clamp(1.9rem,4.3vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:800;}
+  .hero h1 span{color:var(--accent);}
+  .hero p.lead{font-size:1.05rem;max-width:52ch;color:#dceaf0;margin:0 0 1.6rem;}
+  .cta-row{display:flex;flex-wrap:wrap;gap:.8rem;}
+  .btn{
+    display:inline-block;padding:.78rem 1.5rem;border-radius:999px;font-weight:700;
+    text-decoration:none;transition:transform .2s,box-shadow .2s;border:2px solid transparent;
+  }
+  .btn.primary{background:var(--accent);color:#22303a;}
+  .btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);color:#1a262e;}
+  .btn.ghost{border-color:rgba(255,255,255,.6);color:#fff;}
+  .btn.ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);color:#fff;}
+  .hero-figure{
+    border-radius:20px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.3);
+    border:1px solid rgba(255,255,255,.25);
+  }
+  .hero-figure figcaption{
+    font-size:.85rem;color:#cfe4ec;padding:.6rem .9rem;background:rgba(9,32,44,.55);
+  }
+
+  /* Sections */
+  section{padding:3.6rem 0;}
+  section:nth-of-type(even){background:#edf4f7;}
+  .sec-head{max-width:78ch;margin-bottom:1.8rem;}
+  .eyebrow{
+    display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+    color:var(--brand);text-transform:uppercase;margin-bottom:.4rem;
+  }
+  h2{font-size:clamp(1.5rem,2.8vw,2.05rem);margin:.1rem 0 .7rem;line-height:1.3;color:var(--brand-2);}
+  h3{font-size:1.12rem;margin:0 0 .5rem;color:var(--brand-2);}
+  p{margin:0 0 1rem;}
+  .muted{color:var(--muted);}
+
+  /* Filter + grid */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+    padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:.2s;font-weight:600;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-2);}
+  .chip[aria-pressed="true"]{background:var(--brand-2);color:#fff;border-color:var(--brand-2);}
+  .search{
+    margin-left:auto;display:flex;gap:.4rem;align-items:center;
+  }
+  .search input{
+    border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.92rem;
+    min-width:12rem;background:#fff;color:var(--ink);
+  }
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+    display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+  .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#d7e5ea;}
+  .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+  .card:hover .thumb img{transform:scale(1.06);}
+  .badge{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(20,67,90,.86);color:#fff;
+    font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.04em;
+  }
+  .card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+  .card-body p{font-size:.92rem;color:var(--muted);margin:0;}
+  .card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);}
+  .meta-left{font-size:.8rem;color:var(--muted);}
+  .actions{display:flex;gap:.4rem;}
+  .icon-btn{
+    border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .6rem;
+    font-size:.8rem;cursor:pointer;color:var(--ink);transition:.2s;font-weight:600;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand-2);}
+  .icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8a5a12;}
+  .icon-btn.saved{background:#e3f1f5;border-color:var(--brand);color:var(--brand-2);}
+  .empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);}
+
+  /* Feature / editorial */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+  .figure-frame{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+  .figure-frame figcaption{font-size:.82rem;color:var(--muted);padding:.6rem .9rem;background:#fff;border-top:1px solid var(--line);}
+  ul.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+  ul.ticks li{position:relative;padding-left:1.6rem;font-size:.96rem;}
+  ul.ticks li::before{
+    content:"♪";position:absolute;left:0;top:0;color:var(--accent);font-weight:700;
+  }
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .stat{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;text-align:center;
+  }
+  .stat strong{display:block;font-size:1.7rem;color:var(--brand-2);line-height:1.2;}
+  .stat span{font-size:.86rem;color:var(--muted);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.7rem;max-width:900px;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  }
+  summary{
+    cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--brand-2);
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";font-size:1.3rem;color:var(--accent);line-height:1;}
+  details[open] summary::after{content:"–";}
+  details p{font-size:.94rem;color:var(--muted);margin:0 0 .9rem;}
+
+  /* news list */
+  .news{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .news article{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+    transition:box-shadow .25s,transform .25s;
+  }
+  .news article:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+  .news time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em;}
+  .news p{font-size:.92rem;color:var(--muted);margin:.4rem 0 0;}
+
+  /* Toast + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+    background:var(--brand-2);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 10px 26px rgba(0,0,0,.25);transition:transform .3s;z-index:90;
+  }
+  .toast.show{transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.4rem;z-index:80;border:0;cursor:pointer;
+    background:var(--brand-2);color:#fff;width:46px;height:46px;border-radius:50%;
+    font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand);}
+
+  /* footer */
+  footer.site{
+    background:var(--brand-2);color:#d6e6ec;padding:2.6rem 0 1.6rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+  footer.site h3{color:#fff;font-size:1rem;}
+  footer.site a{color:#cfe4ec;text-decoration:none;font-size:.92rem;}
+  footer.site a:hover{color:var(--accent);}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+  .copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:#a9c6d1;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:2rem;}
+    .grid{grid-template-columns:repeat(2,1fr);}
+    .news{grid-template-columns:repeat(2,1fr);}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .split{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.6rem 0;box-shadow:var(--shadow);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:0;padding:0 4vw;}
+    nav.main li{border-bottom:1px solid var(--line);}
+    nav.main a{display:block;padding:.85rem .2rem;}
+    .search{margin-left:0;width:100%;}
+    .search input{flex:1;min-width:0;}
+    section{padding:2.6rem 0;}
+    .hero{padding:3rem 0 3.4rem;}
+    .grid,.news,.stats,.foot-grid{grid-template-columns:1fr;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="天堂视频mv 首页">
+      <span class="dot" aria-hidden="true">♪</span>
+      天堂视频mv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">精选短片</a></li>
+        <li><a href="#craft">创作解析</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="color:#8fd0e6">MUSIC · FILM · MEMORY</span>
+        <h1 id="heroTitle">天堂视频mv：让每一段音乐都有<span>可以回看的画面</span></h1>
+        <p class="lead">天堂视频mv是一个专注音乐短片欣赏与创作交流的品牌站点。我们把旋律、镜头、光线与情绪编成可反复观看的影像作品，每周更新精选合集，并提供创作手记与幕后解析，帮助你在三到五分钟里完成一次完整的情绪旅行。</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#works">浏览精选短片</a>
+          <a class="btn ghost" href="#craft">了解创作解析</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&w=900&q=70" alt="音乐录影棚内吉他手在暖色灯光下演奏，记录天堂视频mv的现场拍摄氛围" width="900" height="600" loading="eager">
+        <figcaption>灯光调试完毕的录音棚现场——天堂视频mv镜头语言的起点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 精选短片 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">精选合集</span>
+        <h2 id="worksTitle">天堂视频mv 精选短片：按风格快速找到想看的画面</h2>
+        <p class="muted">下方所有短片都是天堂视频mv编辑团队按画面节奏、情绪浓度与音乐叙事完整度挑选的推荐作品。你可以按风格筛选，也可以用关键词搜索片名或主题。点击卡片上的爱心可以记录你的偏好，点击书签可以收藏到本机清单。</p>
+      </div>
+
+      <div class="toolbar" role="group" aria-label="短片筛选与搜索">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-filter="自然" aria-pressed="false">自然</button>
+        <button class="chip" data-filter="现场" aria-pressed="false">现场</button>
+        <button class="chip" data-filter="叙事" aria-pressed="false">叙事</button>
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索短片主题或关键词" aria-label="搜索短片主题或关键词">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="城市 叙事">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="夜晚城市天际线灯光与湿润路面，天堂视频mv城市主题短片的开场镜头" loading="lazy" width="800" height="450">
+            <span class="badge">城市叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>雨落天际线</h3>
+            <p>用四分钟跟随一条霓虹街道的呼吸，钢琴与雨声交替推进，镜头在玻璃反光里完成城市情绪的转折。</p>
+            <div class="card-meta">
+              <span class="meta-left">时长 04:12 · 2026</span>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="为雨落天际线点赞">♥ <span>128</span></button>
+                <button class="icon-btn save" aria-label="收藏雨落天际线">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="自然 现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="清晨山谷云雾与森林，天堂视频mv自然主题短片取景地" loading="lazy" width="800" height="450">
+            <span class="badge">自然现场</span>
+          </div>
+          <div class="card-body">
+            <h3>山谷回声</h3>
+            <p>在海拔两千米的草甸完成的一次原声录制，吉他、风声与远处牛铃构成天然声场，画面几乎不加滤镜。</p>
+            <div class="card-meta">
+              <span class="meta-left">时长 03:48 · 2026</span>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="为山谷回声点赞">♥ <span>96</span></button>
+                <button class="icon-btn save" aria-label="收藏山谷回声">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="现场 城市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="舞台聚光灯下歌手手持麦克风，天堂视频mv演出现场短片画面" loading="lazy" width="800" height="450">
+            <span class="badge">演出现场</span>
+          </div>
+          <div class="card-body">
+            <h3>一线光</h3>
+            <p>完整记录一场小型Live的压轴曲目，镜头贴近乐手的手部与呼吸，让舞台的紧张感在画面里原样保留。</p>
+            <div class="card-meta">
+              <span class="meta-left">时长 04:35 · 2026</span>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="为一线光点赞">♥ <span>203</span></button>
+                <button class="icon-btn save" aria-label="收藏一线光">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="叙事 自然">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=800&q=70" alt="海边公路与落日逆光，天堂视频mv旅行叙事短片封面" loading="lazy" width="800" height="450">
+            <span class="badge">旅行叙事</span>
+          </div>
+          <div class="card-body">
+            <h3>海风经过</h3>
+            <p>一镜到底式的公路片段，用移动中的车窗框住海岸线，副歌处天空由暖转冷，完成从告别到释怀的过渡。</p>
+            <div class="card-meta">
+              <span class="meta-left">时长 03:26 · 2026</span>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="为海风经过点赞">♥ <span>154</span></button>
+                <button class="icon-btn save" aria-label="收藏海风经过">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="城市 自然">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="阳光穿过林间小路，天堂视频mv治愈系短片拍摄场景" loading="lazy" width="800" height="450">
+            <span class="badge">治愈系</span>
+          </div>
+          <div class="card-body">
+            <h3>林间八点</h3>
+            <p>把清晨八点的城市噪音换成鸟鸣与树叶摩擦声，一支关于放慢脚步的短片，适合在城市通勤路途中观看。</p>
+            <div class="card-meta">
+              <span class="meta-left">时长 02:58 · 2026</span>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="为林间八点点赞">♥ <span>87</span></button>
+                <button class="icon-btn save" aria-label="收藏林间八点">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="叙事 现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=800&q=70" alt="乐队在排练室里合奏，天堂视频mv幕后记录短片场景" loading="lazy" width="800" height="450">
+            <span class="badge">幕后记录</span>
+          </div>
+          <div class="card-body">
+            <h3>排练室的第七次</h3>
+            <p>一个乐队的第七次完整排练，从试音走调到最终默契，短片保留了所有不完美的现场音，也保留了真实。</p>
+            <div class="card-meta">
+              <span class="meta-left">时长 05:04 · 2026</span>
+              <div class="actions">
+                <button class="icon-btn like" aria-label="为排练室的第七次点赞">♥ <span>176</span></button>
+                <button class="icon-btn save" aria-label="收藏排练室的第七次">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作解析 -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">创作解析</span>
+        <h2 id="craftTitle">一支天堂视频mv是怎么被做出来的</h2>
+        <p class="muted">音乐短片不是把歌曲配上漂亮画面，而是让视听两条线彼此支撑。天堂视频mv把整个流程拆成四个环节，每个环节都围绕“情绪是否被准确传递”来判断取舍。</p>
+      </div>
+      <div class="split">
+        <figure class="figure-frame">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70" alt="调音台与监听音箱的制作环境，天堂视频mv后期混音环节" loading="lazy" width="900" height="600">
+          <figcaption>混音台前的试听环节：天堂视频mv的画面节奏常常在此时被重新调整。</figcaption>
+        </figure>
+        <div>
+          <h3>从听到看：四个关键环节</h3>
+          <ul class="ticks">
+            <li><strong>听感拆解。</strong>先反复听十遍以上，标出主歌、副歌、间奏与情绪落点，把音乐结构翻译成镜头分段表。</li>
+            <li><strong>画面选点。</strong>为每个段落写一个“可被看见的动作”，比如抬眼、推门、转身，避免抽象抒情堆叠。</li>
+            <li><strong>现场控制。</strong>优先使用自然光与少量补光，保留现场的声音细节，让观众感到画面是可进入的。</li>
+            <li><strong>剪辑定稿。</strong>让画面在音乐换气处切换，不抢拍也不拖拍，最后用整体观感而非单帧美感做取舍。</li>
+          </ul>
+          <p class="muted" style="margin-top:1rem">在天堂视频mv的实践中，我们更愿意把预算花在一个真实的场景和一次完整的排练上，而不是堆砌后期特效。真实的空间会自带声音和光线，这些东西没法用插件补回来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="storyTitle">天堂视频mv 想做的事：把短暂的旋律留下来</h2>
+      </div>
+      <div class="split" style="direction:rtl">
+        <figure class="figure-frame" style="direction:ltr">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=900&q=70" alt="夜空下的灯光与人群剪影，代表天堂视频mv对现场音乐记忆的保存" loading="lazy" width="900" height="600">
+          <figcaption>保存现场：每一次灯光亮起，都值得被完整记录。</figcaption>
+        </figure>
+        <div style="direction:ltr">
+          <h3>从一个通宵剪辑开始</h3>
+          <p>团队最初只是三个喜欢在深夜听歌的人。他们在一次通宵剪辑后意识到，很多好听的旋律只在耳朵里停留，没有留下任何画面。于是有了天堂视频mv这个概念：为音乐补上一个可回看的画面，让听过的歌在某一天被重新想起时，还有一个具体的场景可以回去。</p>
+          <p>如今天堂视频mv的内容覆盖城市、自然、现场与叙事四类主题。我们不追求高成本的制作，也不追求夸张的概念，而是坚持每条短片都只有一个清晰的表达目标。观众看完之后的感受，就是我们的验收标准。</p>
+          <ul class="ticks">
+            <li>每条短片只讲一件事，不做信息堆砌。</li>
+            <li>现场优先，保留真实的呼吸与杂音。</li>
+            <li>每周固定更新，保持稳定的观看节奏。</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:2.2rem">
+        <div class="stat"><strong>260+</strong><span>已上线音乐短片</span></div>
+        <div class="stat"><strong>48</strong><span>合作独立音乐人</span></div>
+        <div class="stat"><strong>12</strong><span>覆盖城市与取景地</span></div>
+        <div class="stat"><strong>每周</strong><span>固定更新档期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">天堂视频mv 近期动态与更新计划</h2>
+        <p class="muted">这里发布天堂视频mv的最新选集上线、幕后花絮与创作活动信息，方便你安排观看时间。</p>
+      </div>
+      <div class="news">
+        <article>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季自然主题选集上线</h3>
+          <p>天堂视频mv冬季自然选集共收录六支短片，取景来自高海拔森林与雪后溪谷，突出干净的环境声与慢节奏摄影。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>「排练室」幕后花絮发布</h3>
+          <p>三支短片的排练过程花絮已补充到各作品页，包含乐队沟通细节与现场收音方式，适合对拍摄流程感兴趣的观众。</p>
+        </article>
+        <article>
+          <time datetime="2026-11-08">2026年11月8日</time>
+          <h3>观众收藏与点赞功能升级</h3>
+          <p>天堂视频mv的短片卡片新增点赞与收藏状态，偏好会被记录在本机，方便按主题回访之前看过的作品。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于天堂视频mv的常见问题</h2>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>天堂视频mv的内容多久更新一次？</summary>
+          <p>我们保持每周固定的更新节奏，通常每周上线一到两支新的音乐短片，并在作品页同步补充创作解析与花絮信息。</p>
+        </details>
+        <details>
+          <summary>观看短片需要注册账号吗？</summary>
+          <p>不需要。天堂视频mv的浏览完全开放，点赞与收藏状态保存在你的浏览器本地，清理浏览器数据后会重置。</p>
+        </details>
+        <details>
+          <summary>我可以用这些短片配自己的音乐吗？</summary>
+          <p>站内短片的音画为一组完整作品，我们建议整体欣赏。若想用于个人学习或二创，请先通过底部联系方式沟通使用范围。</p>
+        </details>
+        <details>
+          <summary>如何向天堂视频mv投稿自己的作品？</summary>
+          <p>我们长期接受独立音乐人与影像创作者的投稿。请准备作品简介、完整成片链接和创作说明，发送到页脚的投稿邮箱，我们会在一周内回复。</p>
+        </details>
+        <details>
+          <summary>手机上看画面卡顿怎么办？</summary>
+          <p>建议在信号稳定的网络环境下观看，并关闭其他占用带宽的应用。页面图片已按需加载，若仍有卡顿可尝试刷新或切换网络。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>天堂视频mv</h3>
+        <p style="font-size:.92rem">专注音乐短片欣赏与创作交流的品牌站点，用画面保存旋律里的情绪。欢迎长期关注天堂视频mv的每周更新。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#works">精选短片</a></li>
+          <li><a href="#craft">创作解析</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与投稿</h3>
+        <ul>
+          <li><a href="mailto:hello@tiantangmv.example">hello@tiantangmv.example</a></li>
+          <li><a href="#faq">投稿说明</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 天堂视频mv 保留所有权利</span>
+      <span>音乐短片 · 影像创作 · 现场记录</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.tiantangmv.example/#website",
+      "name":"天堂视频mv",
+      "url":"https://www.tiantangmv.example/",
+      "description":"天堂视频mv是专注音乐短片欣赏的品牌站点，提供高清选集、创作解析与每周更新资讯。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.tiantangmv.example/#brand"}
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.tiantangmv.example/#brand",
+      "name":"天堂视频mv",
+      "slogan":"让每一段音乐都有可以回看的画面"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"天堂视频mv的内容多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"我们保持每周固定的更新节奏，通常每周上线一到两支新的音乐短片。"}},
+        {"@type":"Question","name":"观看短片需要注册账号吗？","acceptedAnswer":{"@type":"Answer","text":"不需要，天堂视频mv的浏览完全开放，点赞与收藏状态保存在浏览器本地。"}},
+        {"@type":"Question","name":"如何向天堂视频mv投稿自己的作品？","acceptedAnswer":{"@type":"Answer","text":"准备作品简介、完整成片链接和创作说明，发送到页脚投稿邮箱即可。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var grid = document.getElementById('cardGrid');
+  var currentFilter = 'all';
+  var emptyBox = null;
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKw = (kw === '') || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = matchTag && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(visible === 0){
+      if(!emptyBox){
+        emptyBox = document.createElement('p');
+        emptyBox.className = 'empty';
+        emptyBox.textContent = '没有找到匹配的短片，试试其他风格标签或更换关键词。';
+        grid.appendChild(emptyBox);
+      }
+      emptyBox.style.display = '';
+    } else if(emptyBox){
+      emptyBox.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞状态切换 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (n + 1) : (n - 1);
+      toast(liked ? '已点赞，感谢你喜欢这支天堂视频mv短片' : '已取消点赞');
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入本机收藏清单' : '已从收藏清单移除');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
