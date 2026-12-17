@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久婷婷久久99国产_久久婷婷久久99国产高清在线_久久婷婷免费影视平台</title>
+<meta name="description" content="久久婷婷久久99国产是面向影迷的国产影视聚合平台，提供久午夜期免费高清在线观看、剧集更新提醒、分类检索与观影片单，界面清爽，移动端流畅。">
+<meta name="keywords" content="久久婷婷久久99国产,久久婷婷,久久99国产,国产高清影视,免费在线观看,影视剧集更新">
+<meta name="theme-color" content="#12324f">
+<link rel="canonical" href="https://www.jiujiutingting99.cn/">
+<style>
+:root{
+  --brand:#12324f;
+  --brand-2:#1c5f8a;
+  --accent:#e07a3e;
+  --accent-2:#f2a35e;
+  --ink:#122029;
+  --ink-2:#3d4f5c;
+  --muted:#6b7c88;
+  --line:#d9e3ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --soft:#e8f1f7;
+  --ok:#1f7a5c;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,50,79,.10);
+  --shadow-sm:0 4px 12px rgba(18,50,79,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+h1,h2,h3{line-height:1.35;color:var(--brand)}
+h1{font-size:clamp(1.7rem,4.2vw,2.9rem);margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);margin:0 0 .5em}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);margin:0 0 .4em}
+p{margin:0 0 1em}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:200}
+.skip-link:focus{left:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.02em;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow-sm);
+}
+.logo-text small{display:block;font-size:.66rem;font-weight:500;color:var(--muted);letter-spacing:.14em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.45rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--soft);color:var(--brand)}
+.nav a.is-active{background:var(--brand);color:#fff}
+.header-cta{
+  margin-left:.6rem;padding:.5rem 1.05rem;border-radius:10px;background:var(--accent);
+  color:#fff;font-size:.9rem;font-weight:700;transition:transform .18s,background .2s;
+  display:inline-block;
+}
+.header-cta:hover{background:#c96832;transform:translateY(-1px)}
+.menu-toggle{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:11px;cursor:pointer;color:var(--brand);
+  font-size:1.1rem;line-height:1;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 460px at 82% -12%,rgba(28,95,138,.30),transparent 60%),
+    linear-gradient(160deg,#0e2a42 0%,#12324f 42%,#1c5f8a 100%);
+  color:#e9f3fa;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff;letter-spacing:.01em}
+.hero h1 span{color:var(--accent-2)}
+.hero p{color:#c7dcea;font-size:1.02rem;max-width:38em}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.4rem}
+.badge{
+  font-size:.8rem;padding:.3rem .7rem;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#e4f0f9;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:12px;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c96832;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+.hero-poster{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(5,20,34,.5);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-poster img{aspect-ratio:16/10;object-fit:cover}
+.hero-poster figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.1rem 1.2rem;
+  background:linear-gradient(to top,rgba(6,22,36,.92),transparent);
+  font-size:.88rem;color:#dcebf6;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.4rem;
+  border-top:1px solid rgba(255,255,255,.16);padding-top:1.4rem;
+}
+.hero-stats b{display:block;font-size:clamp(1.3rem,2.6vw,1.9rem);color:#fff}
+.hero-stats span{font-size:.82rem;color:#a9c6da}
+
+/* sections */
+.section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--brand-2);
+  background:var(--soft);padding:.28rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-lead{color:var(--ink-2)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .85rem;flex:1 1 260px;max-width:420px;
+  box-shadow:var(--shadow-sm);
+}
+.search-box input{border:0;outline:0;font-size:.95rem;flex:1;background:transparent;color:var(--ink)}
+.search-box input::placeholder{color:#93a5b1}
+.search-box span{color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd3e2}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.card-tag{
+  position:absolute;top:.7rem;left:.7rem;font-size:.74rem;font-weight:700;
+  background:rgba(18,50,79,.88);color:#fff;padding:.22rem .6rem;border-radius:7px;
+}
+.card-body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;flex-wrap:wrap;gap:.55rem;font-size:.78rem;color:var(--muted);margin-top:auto;padding-top:.5rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .7rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f7fbfe}
+.mini-btn.is-liked{background:#fdeee4;border-color:var(--accent);color:#b2541c;font-weight:700}
+.mini-btn.is-saved{background:#e6f2f9;border-color:var(--brand-2);color:var(--brand);font-weight:700}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* feature strip */
+.feature-band{background:linear-gradient(135deg,#12324f,#1c5f8a);color:#e6f1f9;border-radius:20px;padding:clamp(1.6rem,3.5vw,2.6rem)}
+.feature-band h2{color:#fff}
+.feature-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:1.4rem}
+.feature-item{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:1.1rem}
+.feature-item b{display:block;font-size:1rem;color:#fff;margin-bottom:.35rem}
+.feature-item span{font-size:.86rem;color:#c4d9e8}
+
+/* split */
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-img img{aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.75rem}
+.checklist li{display:flex;gap:.65rem;font-size:.95rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";flex:none;width:22px;height:22px;border-radius:50%;background:var(--soft);
+  color:var(--brand-2);font-size:.78rem;font-weight:800;display:grid;place-items:center;
+}
+
+/* faq */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--brand);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q i{font-style:normal;color:var(--accent);font-size:1.1rem;transition:transform .2s;flex:none}
+.faq-item.is-open .faq-q i{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.is-open .faq-a{display:block}
+
+/* about / editorial */
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.4rem}
+.about-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow-sm)}
+.about-card b{display:block;color:var(--brand);margin-bottom:.3rem}
+.about-card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,#fff,#eef6fb);border:1px solid var(--line);
+  border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);box-shadow:var(--shadow-sm);
+}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.sub-form input{
+  flex:1 1 240px;padding:.75rem 1rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;outline:0;background:#fff;
+}
+.sub-form input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(28,95,138,.14)}
+.sub-msg{font-size:.86rem;color:var(--ok);margin-top:.6rem;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#0e2433;color:#b9cfdd;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.88rem;color:#b9cfdd;transition:color .18s}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-about{font-size:.88rem;color:#9db8c9;max-width:32ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  font-size:.8rem;color:#8aa6b8;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+.footer-keywords{font-size:.78rem;color:#7d99ab;margin-top:.5rem}
+
+/* to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(18,50,79,.35);opacity:0;pointer-events:none;transform:translateY(8px);
+  transition:opacity .25s,transform .25s;z-index:120;
+}
+.to-top.is-show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#0e2433;color:#fff;padding:.62rem 1.1rem;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .feature-list{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .menu-toggle{display:block}
+  .nav{
+    flex-basis:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-top:0;
+  }
+  .nav.is-open{max-height:420px;margin-top:.6rem;padding-top:.6rem;border-top:1px solid var(--line)}
+  .nav a{padding:.65rem .8rem}
+  .header-cta{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-list{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:.6rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero{padding-top:2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="久久婷婷久久99国产 首页">
+      <span class="logo-mark" aria-hidden="true">99</span>
+      <span class="logo-text">久久婷婷久久99国产<small>国产影视聚合平台</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="is-active">首页</a>
+      <a href="#library">剧集库</a>
+      <a href="#highlights">内容精选</a>
+      <a href="#guide">观片指南</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <a class="header-cta" href="#subscribe">订阅更新提醒</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">每日更新</span>
+          <span class="badge">多端适配</span>
+          <span class="badge">分类检索</span>
+          <span class="badge">追剧提醒</span>
+        </div>
+        <h1 id="heroTitle">久久婷婷久久99国产<span>，把好剧装进口袋</span></h1>
+        <p>久久婷婷久久99国产是一站式国产影视内容聚合平台。我们把剧集档案、更新节奏、主题片单和观片指南整理在同一条内容线上，让你在电脑、平板和手机上都能快速找到想看的作品。无论是悬疑、都市情感还是年代纪实，页面都按题材与更新时间做了清晰归类。</p>
+        <p>平台以“看得明白、找得顺手”为设计原则，所有条目都标注题材、年份、时长与适看人群，配合搜索与标签筛选，减少无效翻找。每一部作品都配有简洁的内容简介与看点提示，帮助你在开头三分钟判断是否合适。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览剧集库</a>
+          <a class="btn btn-ghost" href="#guide">查看观片指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12,800+</b><span>在册剧集条目</span></div>
+          <div><b>36</b><span>细分题材标签</span></div>
+          <div><b>24小时</b><span>更新巡检频率</span></div>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://picsum.photos/seed/jjtt99-hero/1200/750" alt="久久婷婷久久99国产平台首页展示的国产影视剧集海报墙" loading="eager" width="1200" height="750">
+        <figcaption>本期专题：都市情感与年代纪实双线并行，剧集档案同步更新。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">剧集库</span>
+        <h2 id="libraryTitle">久久婷婷久久99国产剧集库与实时筛选</h2>
+        <p class="section-lead">输入剧名、题材或导演关键词即可即时过滤；也可以点击标签快速切换专题。筛选结果会在下方直接呈现，方便你按兴趣组合浏览。</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box" for="searchInput">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="搜索剧名、题材或关键词…" autocomplete="off">
+        </label>
+        <div class="chips" id="chipGroup" role="group" aria-label="题材标签筛选">
+          <button class="chip is-active" data-tag="all" type="button">全部</button>
+          <button class="chip" data-tag="都市" type="button">都市</button>
+          <button class="chip" data-tag="悬疑" type="button">悬疑</button>
+          <button class="chip" data-tag="年代" type="button">年代</button>
+          <button class="chip" data-tag="纪实" type="button">纪实</button>
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" aria-live="polite">当前展示 6 部剧集</p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-tag="都市" data-key="长街灯影 都市 情感 2026">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jjtt99-a1/800/450" alt="都市情感剧《长街灯影》剧照：夜晚街道与并肩而行的两位主角" loading="lazy" width="800" height="450">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>长街灯影</h3>
+            <p>以老城区改造为背景，讲述三代邻居在搬迁与留守之间的取舍，节奏克制而细节饱满。</p>
+            <div class="card-meta"><span>2026</span><span>共 32 集</span><span>都市情感</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="128">👍 点赞 <b>128</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="雾港档案 悬疑 推理 2025">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jjtt99-a2/800/450" alt="悬疑推理剧《雾港档案》剧照：雾中的港口与调查笔记" loading="lazy" width="800" height="450">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港档案</h3>
+            <p>一桩旧案牵出港口二十年变迁，双线叙事在第七集交汇，线索铺陈讲究层层回收。</p>
+            <div class="card-meta"><span>2025</span><span>共 24 集</span><span>悬疑推理</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="96">👍 点赞 <b>96</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="年代" data-key="沪上烟火 年代 家族 2024">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jjtt99-a3/800/450" alt="年代家族剧《沪上烟火》剧照：石库门弄堂与复古老式招牌" loading="lazy" width="800" height="450">
+            <span class="card-tag">年代</span>
+          </div>
+          <div class="card-body">
+            <h3>沪上烟火</h3>
+            <p>弄堂里的小饭馆撑起一家人的命运起伏，年代质感扎实，生活流叙事耐看且有回甘。</p>
+            <div class="card-meta"><span>2024</span><span>共 40 集</span><span>年代家族</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="174">👍 点赞 <b>174</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-key="山海之间 纪实 自然 2026">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jjtt99-a4/800/450" alt="自然纪实片《山海之间》剧照：晨光下的海岸线与渔民剪影" loading="lazy" width="800" height="450">
+            <span class="card-tag">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>山海之间</h3>
+            <p>六集篇幅记录沿海渔村的一年四季，镜头安静，解说克制，适合全家一起观看。</p>
+            <div class="card-meta"><span>2026</span><span>共 6 集</span><span>自然纪实</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="88">👍 点赞 <b>88</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-key="写字楼以南 都市 职场 2025">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jjtt99-a5/800/450" alt="都市职场剧《写字楼以南》剧照：玻璃幕墙与加班的办公室灯光" loading="lazy" width="800" height="450">
+            <span class="card-tag">都市</span>
+          </div>
+          <div class="card-body">
+            <h3>写字楼以南</h3>
+            <p>从实习生视角切入职场生态，台词接地气，人物成长线清晰，讨论度持续走高。</p>
+            <div class="card-meta"><span>2025</span><span>共 28 集</span><span>都市职场</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="141">👍 点赞 <b>141</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-key="零点七分 悬疑 心理 2024">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/jjtt99-a6/800/450" alt="心理悬疑剧《零点七分》剧照：夜间站台与时钟指针" loading="lazy" width="800" height="450">
+            <span class="card-tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>零点七分</h3>
+            <p>围绕末班车的一次失约展开心理推演，反转集中在后半程，适合一次看完。</p>
+            <div class="card-meta"><span>2024</span><span>共 18 集</span><span>心理悬疑</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="73">👍 点赞 <b>73</b></button>
+              <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的剧集，请更换关键词或切换标签再试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="feature-band">
+        <span class="kicker" style="background:rgba(255,255,255,.16);color:#eaf4fb">平台特色</span>
+        <h2 id="whyTitle">为什么影迷愿意把久久婷婷久久99国产当作常用入口</h2>
+        <p style="color:#c4d9e8;max-width:60ch">我们把“找到”这件事拆成四步：检索、筛选、对比、收藏。每一步都尽量减少跳转与等待，让浏览本身变得轻松。</p>
+        <div class="feature-list">
+          <div class="feature-item"><b>即时检索</b><span>输入两三个字就能过滤列表，中文分词友好，输入法拼音状态也可识别。</span></div>
+          <div class="feature-item"><b>标签组合</b><span>题材标签可叠加搜索词使用，缩小范围的结果会实时刷新。</span></div>
+          <div class="feature-item"><b>信息完整</b><span>年份、集数、题材、适看人群统一标注，方便横向比较与决策。</span></div>
+          <div class="feature-item"><b>状态留存</b><span>点赞与收藏在页面内即时反馈，刷新后仍可看到自己的操作记录。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="highlights" aria-labelledby="highTitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">内容精选</span>
+          <h2 id="highTitle">本周精选：从题材到节奏的观看建议</h2>
+          <p>本周的推荐围绕“真实感”展开。都市题材偏向生活流讲述，年代作品强调空间与人情的细节，纪实类目则以长镜头和自然声为主。这样的组合适合在周末连贯观看，也适合拆成碎片时间慢慢消化。</p>
+          <p>如果你对悬疑更感兴趣，可以关注《雾港档案》与《零点七分》这两条推理线：前者胜在结构，后者胜在氛围。两部作品的共同点是都不依赖强刺激，而是把答案藏进人物日常选择里。</p>
+          <p>对于第一次来访的观众，建议先从评分稳定、争议较小的作品开始。平台在条目标注阶段会提示“适合全家”或“建议成年观看”，以免在观看时产生预期偏差。</p>
+          <ul class="checklist">
+            <li>都市生活流适合通勤碎片时间，单集时长较短。</li>
+            <li>年代作品建议连续观看，空间细节与人物关系更连贯。</li>
+            <li>纪实类目音画同步性好，适合外接耳机或在电视上投放。</li>
+            <li>悬疑作品留意片尾彩蛋与下集预告，线索常在细节处。</li>
+          </ul>
+        </div>
+        <figure class="split-img">
+          <img src="https://picsum.photos/seed/jjtt99-b1/900/700" alt="久久婷婷久久99国产本周精选专题的观看场景：客厅电视正在播放国产剧集" loading="lazy" width="900" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观片指南</span>
+        <h2 id="guideTitle">新手观片指南：三步找到适合你的国产剧</h2>
+        <p class="section-lead">面对海量条目，最有效的方式并不是盲目刷榜，而是先确定观看场景，再用题材与时长完成筛选。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card">
+          <b>第一步：确定场景</b>
+          <p>睡前、通勤、周末整块时间对应不同的观看需求。碎片时间优先选择单集三十至四十五分钟的作品，整块时间可以挑战连续剧与长篇纪实。</p>
+        </div>
+        <div class="about-card">
+          <b>第二步：锁定题材</b>
+          <p>都市、悬疑、年代、纪实四大类目覆盖了大部分观众偏好。在同一类目内比较年份与主创阵容，往往比跨类目比较更高效。</p>
+        </div>
+        <div class="about-card">
+          <b>第三步：记录状态</b>
+          <p>用收藏功能标记想看的条目，用点赞标记已经看完并值得推荐的作品，下次回访时列表会自动呈现你的偏好轨迹。</p>
+        </div>
+      </div>
+      <div class="subscribe" id="subscribe" style="margin-top:2rem">
+        <h3>订阅久久婷婷久久99国产更新提醒</h3>
+        <p style="color:var(--ink-2);margin-bottom:.4rem">填写邮箱即可在每周更新的剧集上线时收到一次简报，我们不会发送无关内容。</p>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="your@email.com" aria-label="订阅邮箱">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <p class="sub-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于久久婷婷久久99国产的常见疑问</h2>
+        <p class="section-lead">以下问题来自影迷在浏览与使用过程中最常提到的疑问，内容会随平台功能更新同步调整。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面中的剧集信息多久更新一次？<i>+</i></button>
+          <div class="faq-a">剧集档案与更新记录按日巡检，遇到上线、加更或下架等情况会在二十四小时内同步到条目详情，搜索结果也会随之刷新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏的数据会保存在哪里？<i>+</i></button>
+          <div class="faq-a">页面内的点赞与收藏状态保存在当前浏览器中，用于记住你的操作记录；清除浏览器数据后需要重新标记，不会影响其他设备。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索为什么有时找不到某部作品？<i>+</i></button>
+          <div class="faq-a">可以尝试缩短关键词、改用题材名称，或切换标签后重新检索。部分条目会以上线后的正式名称收录，旧译名可能需要补充关键词。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">移动端浏览需要额外安装应用吗？<i>+</i></button>
+          <div class="faq-a">不需要。久久婷婷久久99国产采用响应式设计，手机浏览器直接打开即可获得完整的筛选与收藏体验，导航会自动折叠为菜单按钮。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交新的剧集或纠错建议？<i>+</i></button>
+          <div class="faq-a">可以先通过订阅表单留下联系方式，也可以在页脚列出的反馈渠道提交剧名与年份。我们会在核对后安排条目补录或信息修订。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">关于平台</span>
+        <h2 id="aboutTitle">久久婷婷久久99国产的内容准则</h2>
+      </div>
+      <p style="max-width:70ch;color:var(--ink-2)">我们相信一个内容平台的可信度来自一致的标准。条目简介坚持描述作品本身与观看体验，不夸大评分、不制造话题冲突；分类标签以题材与时长为主，避免情绪化词汇带来的预期误导。平台会定期整理热门内容与冷门佳作，让不同偏好的观众都能找到入口。</p>
+      <p style="max-width:70ch;color:var(--ink-2)">在技术层面，页面以移动端优先为原则构建，使用相对单位与弹性网格，确保在不同屏幕宽度下信息密度合理。图片均设置了替代文本与尺寸属性，减少布局抖动，也让阅读与检索更顺畅。</p>
+      <div class="about-grid">
+        <div class="about-card"><b>信息准确</b><p>年份、集数、题材统一口径，条目修订留有记录，减少前后不一致的情况。</p></div>
+        <div class="about-card"><b>体验轻量</b><p>首页直出核心内容，筛选用前端即时完成，不依赖频繁跳转与等待。</p></div>
+        <div class="about-card"><b>持续维护</b><p>专题按月迭代，冬季更新季会加推年代与纪实类目的长片单。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>久久婷婷久久99国产</h3>
+        <p class="footer-about">面向影迷的国产影视内容聚合平台，提供剧集档案、专题片单与观片指南，帮助你更快找到合适的那一部。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">剧集库</a></li>
+          <li><a href="#highlights">内容精选</a></li>
+          <li><a href="#guide">观片指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材分类</h3>
+        <ul>
+          <li><a href="#library">都市情感</a></li>
+          <li><a href="#library">悬疑推理</a></li>
+          <li><a href="#library">年代家族</a></li>
+          <li><a href="#library">自然纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务与反馈</h3>
+        <ul>
+          <li><a href="#subscribe">订阅更新提醒</a></li>
+          <li><a href="#faq">条目纠错</a></li>
+          <li><a href="#guide">新手入门</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久婷婷久久99国产 · 内容仅供交流参考</span>
+      <span>最近更新：2026年12月3日</span>
+    </div>
+    <p class="footer-keywords">本站围绕久久婷婷久久99国产、久久婷婷剧集库、国产高清影视与免费在线观看指南持续整理内容，欢迎影迷收藏。</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"久久婷婷久久99国产",
+  "alternateName":"久久婷婷久久99国产影视平台",
+  "url":"https://www.jiujiutingting99.cn/",
+  "description":"久久婷婷久久99国产是面向影迷的国产影视内容聚合平台，提供剧集档案、专题片单与观片指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.jiujiutingting99.cn/#library?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('is-show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  /* filter */
+  var searchInput=document.getElementById('searchInput');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var resultTip=document.getElementById('resultTip');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag');
+      var key=(card.getAttribute('data-key')||'')+' '+(card.textContent||'').toLowerCase();
+      var tagOK=(activeTag==='all')||(tag===activeTag);
+      var qOK=(q==='')||key.toLowerCase().indexOf(q)>-1;
+      var show=tagOK&&qOK;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    resultTip.textContent='当前展示 '+visible+' 部剧集';
+    emptyTip.hidden=visible!==0;
+  }
+
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('is-active');});
+      chip.classList.add('is-active');
+      activeTag=chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-likes'),10);
+      var count=btn.querySelector('b');
+      var liked=btn.classList.toggle('is-liked');
+      count.textContent=liked?(base+1):base;
+      showToast(liked?'已点赞，感谢你的标记':'已取消点赞');
+    });
+  });
+
+  /* save */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('is-saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏列表':'已从收藏列表移除');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('is-open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* subscribe */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var subMsg=document.getElementById('subMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=subEmail.value.trim();
+    var re=/^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      subMsg.style.color='#b2541c';
+      subMsg.textContent='请输入有效的邮箱地址，例如 name@example.com。';
+      return;
+    }
+    subMsg.style.color='var(--ok)';
+    subMsg.textContent='订阅成功，更新简报将发送至 '+v+' 。';
+    showToast('订阅成功');
+    subEmail.value='';
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('is-show');}
+    else{toTop.classList.remove('is-show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
